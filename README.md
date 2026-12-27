@@ -15,4 +15,4 @@ Embedded software engineer, M.Tech Embedded Systems (SRM IST, final semester), b
 **Hardware:** STM32 Nucleo-F446RE · Raspberry Pi 4 · Zynq-7020 (PYNQ-Z2) · oscilloscope
 
 **Open to a 6-month embedded or firmware internship from January 2027.**
-[LinkedIn](https://www.linkedin.com/in/dinesh-vijayakumar-679310250) · dv1158@srmist.edu.in
+[LinkedIn](https://www.linkedin.com/in/dineshkumar-vijayakumar) · dv1158@srmist.edu.in
